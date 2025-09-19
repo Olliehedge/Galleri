@@ -261,3 +261,17 @@ main {
   height: auto;
   transition: transform 0.3s ease;
 }
+
+.til-anders {
+  font-family: nobile;
+  color: rgba(255, 255, 255, 0.817);
+  font-size: 1.5rem;
+}
+
+.til-anders p a {
+  text-decoration: none;
+}
+
+.til-anders a:visited {
+  color: rgba(255, 255, 255, 0.817);
+}
